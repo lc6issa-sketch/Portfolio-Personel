@@ -1,20 +1,76 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <title>Mon Portfolio</title>
+  <meta charset="UTF-8">
+  <title>Mon Portfolio</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <nav>
-          <ul>
-              <li>Accueil</li>
-               <li>A Propos</li>
-                <li>Contact</li>
-          </ul>
-    </nav>
-    <h2>Bienvenue sur mon Portfolio Personnel !</h2>
-    <p>Passionné de la tecnologie et l'informarique </p>
+ <!-- header -->
+    <header class="header">
+      <div class="logo">
+        <img src="image/logo.png" alt="">
+        <article class="titre">
+        <h1>DOUYON PORTFOLIO</h1>
+        </article>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#">Accueil</a></li>
+          <li><a href="#apropos">Apropos</a></li>
+           <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+<!-- HERO -->
+<section class="hero">
+  <h1>Issaka DOUYON</h1>
+  <p>Développeur Web Full Stack</p>
+  <a href="#projets">Voir mes projets</a>
+</section>
+
+<!-- A PROPOS -->
+<section>
+  <h2>À propos</h2>
+  <p>Je suis développeur passionné spécialisé en développement web...</p>
+</section>
+
+<!-- COMPETENCES -->
+<section>
+  <h2>Compétences</h2>
+  <ul>
+    <li>HTML / CSS</li>
+    <li>JavaScript</li>
+    <li>PHP / SQL</li>
+  </ul>
+</section>
+
+<!-- PROJETS -->
+<section id="projets">
+  <h2>Mes Projets</h2>
+
+  <div class="projet">
+    <h3>Application Santé Mali</h3>
+    <p>Application de suivi des maladies infectieuses</p>
+  </div>
+
+  <div class="projet">
+    <h3>Gestion Utilisateur SQL</h3>
+    <p>Base de données avec PostgreSQL</p>
+  </div>
+
+</section>
+
+<!-- CONTACT -->
+<section>
+  <h2>Contact</h2>
+  <form>
+    <input type="text" placeholder="Nom">
+    <input type="email" placeholder="Email">
+    <textarea placeholder="Message"></textarea>
+    <button>Envoyer</button>
+  </form>
+</section>
+
 </body>
 </html>
